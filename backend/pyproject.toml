@@ -49,3 +49,12 @@ testpaths = ["tests"]
 markers = [
     "integration: tests that require live Supabase and OpenAI credentials",
 ]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
